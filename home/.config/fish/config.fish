@@ -4,6 +4,7 @@ if status is-interactive
     # Commands to run in interactive sessions can go here
     alias rm="trash"
     alias music="mpv ~/Music/ --shuffle --no-audio-display --loop-playlist --input-ipc-server=/tmp/mpvsocket"
+    alias c="wl-copy"
 
     set -Ux EDITOR "nvim"
 

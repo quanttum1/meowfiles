@@ -1217,9 +1217,10 @@ require("lazy").setup({
 			set({ "n", "x" }, "<leader>n", function()
 				mc.matchAddCursor(1)
 			end)
-			set({ "n", "x" }, "<leader>s", function()
-				mc.matchSkipCursor(1)
-			end)
+			-- i commented it because it conflicts with my <leader>s to to wrap a phrase
+			-- set({ "n", "x" }, "<leader>s", function()
+			-- 	mc.matchSkipCursor(1)
+			-- end)
 			set({ "n", "x" }, "<leader>N", function()
 				mc.matchAddCursor(-1)
 			end)

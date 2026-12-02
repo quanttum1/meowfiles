@@ -60,6 +60,8 @@ input * {
 }
 
 
+bindsym --to-code $mod+u exec python3 ~/.config/sway/scripts/change-layout.py
+
 output HDMI-A-1 {
     resolution 3840x2160
     scale 2
@@ -135,8 +137,9 @@ bindsym --to-code XF86AudioMute exec --no-startup-id pactl set-sink-mute @DEFAUL
 bindsym --to-code XF86AudioMicMute exec --no-startup-id pactl set-source-mute @DEFAULT_SOURCE@ toggle && $refresh_i3status
 
 bindsym --to-code Print exec --no-startup-id bash ~/.config/sway/scripts/screenshot.sh
+bindsym --to-code $mod+Print exec --no-startup-id bash ~/.config/sway/scripts/screenshot_frozen.sh
 
-bindsym --to-code XF86Calculator exec --no-startup-id wezterm start --always-new-process -e ipython3 ~/.config/sway/scripts/python_shell.py
+bindsym --to-code XF86Calculator exec --no-startup-id wezterm start -e ipython3 ~/.config/sway/scripts/python_shell.py
 
 # clipboard history selection
 bindsym --to-code $mod+slash exec cliphist list | my-wofi-wrapper --dmenu --normal-window --cache-file=/dev/null | cliphist decode | wl-copy
@@ -151,7 +154,8 @@ floating_modifier $mod
 tiling_drag titlebar
 
 # start a terminal
-bindsym --to-code $mod+Return exec wezterm start --always-new-process
+bindsym --to-code $mod+Return exec wezterm start
+bindsym --to-code $mod+Shift+Return exec wezterm start -e fish
 
 # kill focused window
 bindsym --to-code $mod+Shift+q kill
