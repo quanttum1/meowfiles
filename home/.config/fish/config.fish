@@ -27,7 +27,7 @@ if status is-interactive
     # end
     # `X-cookies` is needed when YT asks me to comfirm i'm not a bot
     # `X-worst` is needed when my internet is shit, usually it doesn't affect the quality of audio that much
-    set -Ux LOFI_URL "https://youtu.be/jfKfPfyJRdk"
+    set -Ux LOFI_URL "https://youtu.be/rFZHOHl-L8A"
     alias lofi="mpv --force-window=immediate $LOFI_URL"
     alias lofi-cookies="mpv --force-window=immediate $LOFI_URL --ytdl-raw-options=cookies-from-browser=firefox"
     alias lofi-worst="mpv --ytdl-format=worst --force-window=immediate $LOFI_URL"
