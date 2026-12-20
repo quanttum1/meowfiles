@@ -5,6 +5,7 @@ if status is-interactive
     alias rm="trash"
     alias music="mpv ~/Music/ --shuffle --no-audio-display --loop-playlist --input-ipc-server=/tmp/mpvsocket"
     alias c="wl-copy"
+    alias rp="realpath"
 
     set -Ux EDITOR "nvim"
 
@@ -47,7 +48,6 @@ if status is-interactive
 
     alias yt-cookies="yt --cookies-from-browser firefox"
 
-    alias neome="python3 ~/src/simple_neome/main.py"
     alias mcal="ncal -M -b"
     alias nv="nvim +'NvimTreeOpen'"
 
